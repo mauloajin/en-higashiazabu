@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "reason": "親がGoogle Maps公開名/NAPを別途確認",
+    "csvName": "eN 東麻布",
+    "weeklyHours": {
+      "日曜日の営業時間": "",
+      "月曜日の営業時間": "",
+      "火曜日の営業時間": "",
+      "水曜日の営業時間": "",
+      "木曜日の営業時間": "",
+      "金曜日の営業時間": "",
+      "土曜日の営業時間": ""
+    },
+    "source": "https://www.google.com/maps?cid=7415714412046779762",
+    "method": "Direct public Google Maps verification",
+    "checkedDate": "2026-12-03",
+    "publicName": "eN 東麻布",
+    "hoursEvidence": "親のGoogle Maps公開画面で17時〜23時確認、店舗管理食べログも一致。CSV時間欄は空欄。"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=7415714412046779762",
+    "https://tabelog.com/tokyo/A1307/A130702/13327877/",
+    "https://www.instagram.com/en_higashiazabu/"
+  ],
+  "photoSource": {
+    "folder": "1di4oe7wAPSM5B8k7V0CJKeh0eMGFTHYd",
+    "hero": {
+      "driveId": "1odLkC1w8s6o_Kpw6JaGGkeNboeOpdN-7",
+      "title": "03_eN_meat-dish.jpeg",
+      "width": 1400,
+      "height": 934
+    },
+    "detail": {
+      "driveId": "1uR7yo13TcBaVzwePVxWg9-EhvP_Exhv8",
+      "title": "12_eN_private-room.jpeg",
+      "width": 1400,
+      "height": 934
+    }
+  },
+  "omissions": [
+    "Google CSV同電話重複のeN/eN東麻布は週時間全空欄。親がMaps現在17〜23時と確認済み、現行店管理食べログも一致。年不明の12月店休列挙は本文不掲載。"
+  ]
+}
